@@ -4,6 +4,15 @@
 
 Projet réalisé dans le cadre d'un test technique pour **AdContent**. Il s'agit d'un format publicitaire interstitiel plein écran, responsive et animé, développé en HTML5, CSS3 et JavaScript avec la librairie GSAP pour les animations.
 
+### Installation
+
+Aucune installation requise ! Le projet fonctionne directement dans un navigateur.
+Démarrez l'experiance en lancant index.html.
+
+```bash
+Clic droit sur index.html → "Open with Live Server"
+```
+
 ## 🎯 Objectifs du projet
 
 - Créer un format publicitaire interstitiel responsive
@@ -58,8 +67,8 @@ Test_Technique_AdContent_Dev/
 │   │
 │   ├── config.js                # Configuration dynamique
 │   ├── custom.json              # Données de configuration
-│   ├── index.html               # Page de menu / séléction du format
-│   └── demo.html                # Page de démonstration
+│   ├── index.html               # Page de démonstration
+│   └── Interstitiel.html        # Page de menu / séléction du format
 │
 ├── maquettes/                   # Maquettes de référence
 ├── Test_technique.pdf           # Énoncé du test
@@ -74,15 +83,6 @@ Test_Technique_AdContent_Dev/
 - **GSAP 3.x** : Animations avancées et timeline
 - **URLSearchParams API** : Gestion des paramètres dynamiques
 
-## 🎬 Utilisation
-
-### Installation
-
-Aucune installation requise ! Le projet fonctionne directement dans un navigateur.
-
-```bash
-Clic droit sur demo.html → "Open with Live Server"
-```
 
 ### Accès
 
