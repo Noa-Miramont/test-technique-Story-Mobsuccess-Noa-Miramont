@@ -1,0 +1,500 @@
+/* Reset et base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow: hidden;
+    background: #000;
+    height: 100vh;
+    width: 100vw;
+  }
+  
+  /* Container principal - occupe tout l'écran */
+  #crea {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* Background dynamique */
+  .background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+  }
+  
+  /* Contenu principal */
+  .content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 15px;
+    overflow: hidden;
+  }
+  
+  /* Textes promotionnels */
+  .texts {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    margin-top: 20px;
+    flex-shrink: 0;
+  }
+  
+  .text {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin: 0 auto 15px;
+    opacity: 0;
+  }
+
+  .text4-5-container {
+    opacity: 0;
+  }
+  
+  /* Personnages */
+  .characters {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    gap: 0;
+    width: 100%;
+    z-index: 5;
+  }
+  
+  .character {
+    height: auto;
+    width: auto;
+    max-width: none;
+    opacity: 0;
+    display: block;
+  }
+
+  .character-1 {
+    animation-delay: 0.2s;
+    left: 0;
+    z-index: 5;
+  }
+  
+  .character-2 {
+    animation-delay: 0.4s;
+    z-index: 6;
+  }
+  
+  .character-3 {
+    animation-delay: 0.6s;
+    z-index: 5;
+  }
+  
+  /* CTA Container */
+  .cta-container {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 15;
+  }
+  
+  .cta-button {
+    position: relative;
+    width: 100%;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    opacity: 0;
+  }
+  
+  .cta-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .store-name {
+    position: absolute;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  /* Mention légale */
+  .legal-mention {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    max-width: 280px;
+    z-index: 101;
+  }
+  
+  .legal-image {
+    width: 100%;
+    height: auto;
+    opacity: 0.7;
+  }
+  
+  /* Dégradé bottom */
+  .gradient-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    pointer-events: none;
+  }
+  
+  .gradient-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  /* Responsive Mobile (320px - 480px) - Taille d'origine */
+  @media screen and (max-width: 480px) {
+    .content {
+      padding: 15px;
+    }
+  
+    .texts {
+      margin-top: 40px;
+    }
+  
+    .text-1 {
+      width: 85%;
+    }
+  
+    .text-2{
+      width: 50%;
+    }
+
+    .text4-5-container {
+        transform: translateY(-100%);
+    }
+
+    .text-3 {
+      width: 80%;
+    }
+  
+    .characters {
+      bottom: 0px;
+    }
+
+    .character {
+      height: 48vh;
+      width: auto;
+    }
+
+    .character-1 {
+      position: absolute;
+      left: 0;
+      right: auto;
+      transform: none;
+      z-index: 6;
+    }
+
+    .character-2 {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5;
+    }
+
+    .character-3 {
+      position: absolute;
+      right: 0;
+      left: auto;
+      transform: none;
+      z-index: 4;
+    }
+  
+    .cta-container {
+      width: 80%;
+      bottom: 70px;
+    }
+  
+    .store-name {
+      font-size: 4vw;
+      left: 20%;
+    }
+  
+    .legal-mention {
+      bottom: 30px;
+    }
+  }
+  
+  /* Responsive Tablette (481px - 1024px) */
+  @media screen and (min-width: 481px) and (max-width: 1024px) {
+    .content {
+        padding: 15px;
+      }
+    
+      .texts {
+        margin-top: 20px;
+      }
+    
+      .text-1 {
+        width: 80%;
+      }
+    
+      .text-2{
+        width: 40%;
+      }
+  
+      .text-3 {
+        width: 70%;
+      }
+
+      .text4-5-container {
+        transform: translateY(-120%);
+      }
+    
+      .characters {
+        bottom: 0px;
+      }
+  
+      .character {
+        height: 48vh;
+        width: auto;
+      }
+  
+      .character-1 {
+        position: absolute;
+        left: 0;
+        right: auto;
+        transform: none;
+        z-index: 6;
+      }
+  
+      .character-2 {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 5;
+      }
+  
+      .character-3 {
+        position: absolute;
+        right: 0;
+        left: auto;
+        transform: none;
+        z-index: 4;
+      }
+    
+      .cta-container {
+        width: 50%;
+        bottom: 100px;
+      }
+    
+      .store-name {
+        font-size: 3vw;
+        left: 20%;
+      }
+    
+      .legal-mention {
+        bottom: 30px;
+      }
+  }
+  
+  /* Responsive Desktop (1025px+) */
+  @media screen and (min-width: 1025px) {
+    .content {
+      padding: 15px;
+    }
+  
+    .texts {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: flex-start;
+    }
+  
+    .text-1 {
+      width: 50%;
+      padding-left: 60px;
+    }
+  
+    .text-2 {
+      width: 20%;
+      margin-top: 150px;
+      transform: translateX(-350px);
+    }
+
+    .text-3{
+      margin-top: 20px;
+      width: 200% !important;
+      height: auto !important;
+      max-width: none !important;
+      max-height: none !important;
+      transform: translateX(-25%);
+    }
+
+    .text-4, .text-5 {
+      width: 200% !important;
+      height: auto !important;
+      max-width: none !important;
+      max-height: none !important;
+  }
+
+    .text4-5-container {
+      margin-top: 30px;
+      transform: translateX(-150%);
+  }
+  
+    .characters {
+      bottom: 0px;
+      opacity: 0;
+    }
+
+    .character {
+      height: 48vh;
+      width: auto;
+      opacity: 0;
+    }
+  
+    .cta-container {
+      width: 25%;
+      bottom: 50px;
+    }
+  
+    .store-name {
+      font-size: 1.5vw;
+      left: 20%;
+    }
+  
+    .legal-mention {
+      bottom: 20px;
+    }
+  }
+
+  /* Animations d'apparition */
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeInScale {
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Classes d'animation */
+  .text.animate {
+    animation: fadeInUp 0.6s ease forwards;
+  }
+  
+  .character.animate {
+    animation: fadeInUp 0.8s ease forwards;
+  }
+  
+  .cta-button.animate {
+    animation: fadeInScale 0.5s ease forwards;
+  }
+  
+  /* Mode paysage mobile */
+  @media screen and (max-height: 500px) and (orientation: landscape) {
+    .content {
+        padding: 15px;
+      }
+    
+      .texts {
+        margin-top: 30px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+      }
+    
+      .text-1 {
+        width: 50%;
+        padding-left: 60px;
+      }
+    
+      .text-2 {
+        width: 20%;
+        margin-top: 75px;
+        transform: translateX(-215%);
+      }
+  
+      .text-3{
+        margin-top: 20px;
+        width: 200% !important;
+        height: auto !important;
+        max-width: none !important;
+        max-height: none !important;
+        transform: translateX(-25%);
+      }
+
+      .text-4, .text-5 {
+        width: 200% !important;
+        height: auto !important;
+        max-width: none !important;
+        max-height: none !important;
+    }
+
+      .text4-5-container {
+        margin-top: 30px;
+        transform: translateX(-150%);
+    }
+    
+      .characters {
+        bottom: 0px;
+        opacity: 0;
+      }
+  
+      .character {
+        height: 48vh;
+        width: auto;
+        opacity: 0;
+      }
+    
+      .cta-container {
+        width: 25%;
+        bottom: 50px;
+      }
+    
+      .store-name {
+        font-size: 1.5vw;
+        left: 20%;
+      }
+    
+      .legal-mention {
+        bottom: 20px;
+      }
+  }

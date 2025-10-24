@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./assets/favicon.jpeg">
+  <title>Menu</title>
+  
+  <style>
+    body {
+      background-color: #CFCFCF;
+      font-family: RedHat, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+ 
+
+    .demo-links {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-evenly;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      margin: 0 ;
+      background: #CFCFCF;
+    }
+
+    .demo-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #CFCFCF;
+      text-decoration: none;
+    }
+    
+    .mockup {
+      transition: all 0.7s ease-out;
+      width: 20vw;
+      height: auto;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s ease-out forwards;
+    }
+
+    .link1 .mockup {
+      animation-delay: 0.2s;
+    }
+
+    .link2 .mockup {
+      animation-delay: 0.4s;
+    }
+
+    .link1:hover .mockup{
+      width: 22vw;
+    }
+
+    .link2:hover .mockup {
+      width: 22vw;
+    }
+
+    .click-message {
+      position: absolute;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bar {
+      background-color: black;
+      width: 50px;
+      height: 1px;
+      opacity: 0;
+      transform: scaleX(0);
+      animation: scaleIn 0.8s ease-out forwards;
+    }
+
+    .bar:nth-child(1) {
+      animation-delay: 1.4s;
+      transform-origin: right;
+    }
+
+    .bar:nth-child(3) {
+      animation-delay: 1.4s;
+      transform-origin: left;
+    }
+
+    h1 {
+      color: rgb(0, 0, 0);
+      text-align: center;
+      font-size: 14px;
+      font-weight: 300;
+      opacity: 0;
+      transform: translateY(10px);
+      animation: fadeInUp 0.8s ease-out forwards;
+      animation-delay: 1s;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scaleIn {
+      to {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+    }
+
+    /* ===== RESPONSIVE DESIGN ===== */
+
+    /* Mobile Portrait (320px - 480px) */
+    @media screen and (max-width: 480px) {
+      .demo-links {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .mockup {
+        width: 50vw;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 65vw;
+        max-width: 270px;
+      }
+
+      .click-message {
+        bottom: 30px;
+        gap: 8px;
+      }
+
+      .bar {
+        width: 30px;
+      }
+
+      h1 {
+        font-size: 12px;
+      }
+    }
+
+    /* Mobile Landscape */
+    @media screen and (max-height: 500px) and (orientation: landscape) {
+      .demo-links {
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .mockup {
+        width: 10vw;
+      }
+
+
+      .click-message {
+        bottom: 10px;
+        gap: 8px;
+      }
+
+      .bar {
+        width: 35px;
+      }
+
+      h1 {
+        font-size: 11px;
+      }
+    }
+
+    /* Tablette Portrait (481px - 768px) */
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+      .demo-links {
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .mockup {
+        width: 30vw;
+        max-width: 300px;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 55vw;
+        max-width: 330px;
+      }
+
+      .click-message {
+        bottom: 40px;
+        gap: 12px;
+      }
+
+      .bar {
+        width: 45px;
+      }
+
+      h1 {
+        font-size: 13px;
+      }
+    }
+
+    /* Tablette Landscape / Small Desktop (769px - 1024px) */
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+      .demo-links {
+        flex-direction: row;
+        gap: 40px;
+      }
+
+      .mockup {
+        width: 30vw;
+        max-width: 280px;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 33vw;
+        max-width: 310px;
+      }
+
+      .click-message {
+        bottom: 45px;
+        gap: 12px;
+      }
+
+      .bar {
+        width: 50px;
+      }
+
+      h1 {
+        font-size: 14px;
+      }
+    }
+
+    /* Desktop (1025px+) - Default styles already defined above */
+    @media screen and (min-width: 1025px) {
+      .mockup {
+        width: 20vw;
+        max-width: 350px;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 22vw;
+        max-width: 380px;
+      }
+
+      .click-message {
+        bottom: 50px;
+        gap: 10px;
+      }
+
+      .bar {
+        width: 50px;
+      }
+
+      h1 {
+        font-size: 14px;
+      }
+    }
+
+    /* Large Desktop (1440px+) */
+    @media screen and (min-width: 1440px) {
+      .mockup {
+        width: 18vw;
+        max-width: 400px;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 20vw;
+        max-width: 440px;
+      }
+
+      .click-message {
+        bottom: 60px;
+        gap: 15px;
+      }
+
+      .bar {
+        width: 60px;
+      }
+
+      h1 {
+        font-size: 15px;
+      }
+    }
+
+    /* Extra Small Mobile (< 320px) */
+    @media screen and (max-width: 320px) {
+      .demo-links {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+      }
+
+      .mockup {
+        width: 70vw;
+        max-width: 200px;
+      }
+
+      .link1:hover .mockup,
+      .link2:hover .mockup {
+        width: 75vw;
+        max-width: 220px;
+      }
+
+      .click-message {
+        bottom: 10px !important;
+        gap: 6px;
+      }
+
+      .bar {
+        width: 25px;
+      }
+
+      h1 {
+        font-size: 11px;
+      }
+    }
+   
+  </style>
+
+</head>
+<body>
+    <div class="demo-links">
+      <a href="Interstitiel.html?custom_bg=hexa&store_name=Bordeaux" class="demo-link link1">
+        <img src="assets/offer/left-mockup.png" alt="left-mockup" class="mockup">
+      </a>
+      <a href="Interstitiel.html?custom_bg=image&store_name=Paris"  class="demo-link link2">
+        <img src="assets/offer/right-mockup.png" alt="right-mockup" class="mockup">
+      </a>
+      <div class="click-message">
+        <div class="bar"></div>
+        <h1>Click to select</h1>
+        <div class="bar"></div>
+      </div>
+    </div>
+</body>
+</html>
